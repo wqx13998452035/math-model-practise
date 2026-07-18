@@ -1,0 +1,157 @@
+{
+  "samples": [
+    {
+      "file": "附件1.xlsx",
+      "q": "Q2",
+      "material": "SiC",
+      "angle_deg": 10.0,
+      "rows": 7468,
+      "sigma_min_cm": 400.1569,
+      "sigma_max_cm": 4000.122,
+      "reflectance_min_pct": 0.636093383,
+      "reflectance_max_pct": 95.38499492,
+      "peak": {
+        "interval_count": 17,
+        "thickness_um_mean": 8.146902539873611,
+        "thickness_um_std": 0.428752449801499,
+        "thickness_um_median": 8.094813996323147,
+        "interval_table": "results/analysis/附件1_peak_intervals.csv"
+      },
+      "fft": {
+        "fringe_frequency_cycles_per_cm": 0.004138342014655499,
+        "n_eff": 2.45047226998299,
+        "thickness_um": 8.465249499198892
+      },
+      "visibility": {
+        "visibility_median": 0.11358341641462778,
+        "reflectance_range_pct": 94.748901537
+      }
+    },
+    {
+      "file": "附件2.xlsx",
+      "q": "Q2",
+      "material": "SiC",
+      "angle_deg": 15.0,
+      "rows": 7468,
+      "sigma_min_cm": 400.1569,
+      "sigma_max_cm": 4000.122,
+      "reflectance_min_pct": 0.976744442,
+      "reflectance_max_pct": 102.7393552,
+      "peak": {
+        "interval_count": 18,
+        "thickness_um_mean": 8.052741155459096,
+        "thickness_um_std": 0.6568025488195852,
+        "thickness_um_median": 7.845711571756713,
+        "interval_table": "results/analysis/附件2_peak_intervals.csv"
+      },
+      "fft": {
+        "fringe_frequency_cycles_per_cm": 0.0037934801801008736,
+        "n_eff": 2.45047226998299,
+        "thickness_um": 7.783842716835898
+      },
+      "visibility": {
+        "visibility_median": 0.10827993848445694,
+        "reflectance_range_pct": 101.76261075800001
+      }
+    },
+    {
+      "file": "附件3.xlsx",
+      "q": "Q3",
+      "material": "Si",
+      "angle_deg": 10.0,
+      "rows": 7468,
+      "sigma_min_cm": 400.1569,
+      "sigma_max_cm": 4000.122,
+      "reflectance_min_pct": 0.134384598,
+      "reflectance_max_pct": 79.8019744,
+      "peak": {
+        "interval_count": 4,
+        "thickness_um_mean": 3.9709922974024523,
+        "thickness_um_std": 0.05644842741866794,
+        "thickness_um_median": 3.9847750540339826,
+        "interval_table": "results/analysis/附件3_peak_intervals.csv"
+      },
+      "fft": {
+        "fringe_frequency_cycles_per_cm": 0.0029200405301613576,
+        "n_eff": 3.4200000000000013,
+        "thickness_um": 4.274578657973225
+      },
+      "visibility": {
+        "visibility_median": 0.03293559606757575,
+        "reflectance_range_pct": 79.66758980200001
+      }
+    },
+    {
+      "file": "附件4.xlsx",
+      "q": "Q3",
+      "material": "Si",
+      "angle_deg": 15.0,
+      "rows": 7468,
+      "sigma_min_cm": 400.1569,
+      "sigma_max_cm": 4000.122,
+      "reflectance_min_pct": 0.349331123,
+      "reflectance_max_pct": 91.48944351,
+      "peak": {
+        "interval_count": 5,
+        "thickness_um_mean": 3.9895937576569183,
+        "thickness_um_std": 0.05775984655595934,
+        "thickness_um_median": 3.9701796487717735,
+        "interval_table": "results/analysis/附件4_peak_intervals.csv"
+      },
+      "fft": {
+        "fringe_frequency_cycles_per_cm": 0.0029200405301613576,
+        "n_eff": 3.4200000000000013,
+        "thickness_um": 4.281342700460259
+      },
+      "visibility": {
+        "visibility_median": 0.019973512758548938,
+        "reflectance_range_pct": 91.140112387
+      }
+    }
+  ],
+  "combined": {
+    "SiC_peak": {
+      "weighted_mean_um": 8.020381604874462,
+      "angle_spread_um": 0.176142013620936,
+      "angle_values_um": [
+        8.094813996323147,
+        7.845711571756713
+      ]
+    },
+    "SiC_fft": {
+      "weighted_mean_um": 8.124546108017395,
+      "angle_spread_um": 0.48182735655537895,
+      "angle_values_um": [
+        8.465249499198892,
+        7.783842716835898
+      ]
+    },
+    "Si_peak": {
+      "weighted_mean_um": 3.9776449239411757,
+      "angle_spread_um": 0.01032051003507383,
+      "angle_values_um": [
+        3.9847750540339826,
+        3.9701796487717735
+      ]
+    },
+    "Si_fft": {
+      "weighted_mean_um": 4.277960679216743,
+      "angle_spread_um": 0.004782900310815579,
+      "angle_values_um": [
+        4.274578657973225,
+        4.281342700460259
+      ]
+    }
+  },
+  "multi_beam_diagnostic": {
+    "rule": "large sustained fringe visibility and high baseline reflectance indicate stronger Fabry-Perot multi-beam effect",
+    "SiC_visibility_median": [
+      0.11358341641462778,
+      0.10827993848445694
+    ],
+    "Si_visibility_median": [
+      0.03293559606757575,
+      0.019973512758548938
+    ]
+  }
+}
