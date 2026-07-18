@@ -1,0 +1,33 @@
+{
+  "problem": 1,
+  "threshold": 0.8,
+  "total_effective_time": 1.4,
+  "intervals": [
+    [
+      8.1,
+      9.5
+    ]
+  ],
+  "max_ratio": 1.0,
+  "plan": {
+    "drone": "FY1",
+    "bomb_id": 1,
+    "target": "M1",
+    "speed": 120.0,
+    "heading": 180.0,
+    "drop_time": 1.5,
+    "delay": 3.6,
+    "drop_pos": [
+      17620.0,
+      0.0,
+      1800.0
+    ],
+    "burst_time": 5.1,
+    "burst_pos": [
+      17188.0,
+      0.0,
+      1736.496
+    ],
+    "effective_time": 1.4
+  }
+}

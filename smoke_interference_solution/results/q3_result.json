@@ -1,0 +1,79 @@
+{
+  "problem": 3,
+  "total_effective_time": 8.5,
+  "intervals": [
+    [
+      3.9000000000000004,
+      11.0
+    ],
+    [
+      11.4,
+      12.8
+    ]
+  ],
+  "plans": [
+    {
+      "drone": "FY1",
+      "bomb_id": 1,
+      "target": "M1",
+      "speed": 114.76524,
+      "heading": 178.780031,
+      "drop_time": 0.096705,
+      "delay": 3.120687,
+      "drop_pos": [
+        17788.904194,
+        0.236293,
+        1800.0
+      ],
+      "burst_time": 3.217391,
+      "burst_pos": [
+        17430.839013,
+        7.861538,
+        1752.28044
+      ],
+      "effective_time": 4.6
+    },
+    {
+      "drone": "FY1",
+      "bomb_id": 2,
+      "target": "M1",
+      "speed": 136.83352,
+      "heading": 179.956224,
+      "drop_time": 2.793196,
+      "delay": 4.858978,
+      "drop_pos": [
+        17417.797252,
+        0.292016,
+        1800.0
+      ],
+      "burst_time": 7.652174,
+      "burst_pos": [
+        16752.926411,
+        0.8,
+        1684.312641
+      ],
+      "effective_time": 2.5
+    },
+    {
+      "drone": "FY1",
+      "bomb_id": 3,
+      "target": "M1",
+      "speed": 139.794671,
+      "heading": 179.830064,
+      "drop_time": 5.345129,
+      "delay": 6.046176,
+      "drop_pos": [
+        17052.782805,
+        2.216204,
+        1800.0
+      ],
+      "burst_time": 11.391304,
+      "burst_pos": [
+        16207.563363,
+        4.723077,
+        1620.874413
+      ],
+      "effective_time": 1.4
+    }
+  ]
+}
